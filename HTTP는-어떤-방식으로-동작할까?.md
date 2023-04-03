@@ -24,9 +24,9 @@ RequestHandler는 Runnable 인터페이스를 구현하고 있다.
 
 Thread 클래스의 생성자에서 객체를 생성할 때 Thread 클래스 내부에서는 Runnable 객체의 run() 메소드를 호출한다.
 
-Thread와 Runnable은 좀 생소한 개념인 것 같다
-[Thread와 Runnable에 대한 이해 및 사용법](https://mangkyu.tistory.com/258)
-[oracle 공식문서](https://docs.oracle.com/javase/7/docs/api/java/lang/Runnable.html)
+Thread와 Runnable은 좀 생소한 개념인 것 같다  
+[Thread와 Runnable에 대한 이해 및 사용법](https://mangkyu.tistory.com/258)  
+[oracle 공식문서](https://docs.oracle.com/javase/7/docs/api/java/lang/Runnable.html)  
 
 RequestHandler 클래스의 run()은
 HTTP 요청이 들어오면 요청을 처리하고 응답을 클라이언트에게 전송한다.
