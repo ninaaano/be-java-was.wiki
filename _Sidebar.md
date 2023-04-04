@@ -4,3 +4,4 @@
 * [URI 설계](https://github.com/ninaaano/be-java-was/wiki/API-URI-%EC%84%A4%EA%B3%84)
 
 ### step - 2
+* [GET/POST](https://github.com/ninaaano/be-java-was/wiki/GET---POST)
